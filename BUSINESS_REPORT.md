@@ -1,6 +1,4 @@
 
-###  Business Report
-
 # Business Report: Telco Customer Churn Prediction
 
 ## 1. Executive Summary
