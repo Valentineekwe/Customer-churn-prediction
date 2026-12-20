@@ -99,5 +99,5 @@ Final evaluation on Test set with Classification Report and Confusion Matrix.
 
 ### Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/telco-customer-churn.git
+git clone https://github.com/Valentineekwe/telco-customer-churn.git
 cd telco-customer-churn
