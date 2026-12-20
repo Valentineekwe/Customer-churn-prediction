@@ -22,7 +22,7 @@ The goal is to identify high-risk customers early and target them with retention
 File: WA_Fn-UseC_-Telco-Customer-Churn.csv  
 Source: IBM Telco Customer Churn Dataset (Kaggle)  
 Rows: 7,043 customers  
-Columns:** 21 columns
+Columns: 21 columns
 
 Key columns:
 - `customerID`, `gender`, `SeniorCitizen`, `Partner`, `Dependents`
